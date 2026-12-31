@@ -1,0 +1,14 @@
+[
+  {"title": "How tool calling works in LLM agents: a step-by-step guide", "snippet": "We walk through the request/response loop that lets a model call functions, with code.", "source_type": "engineering", "teachable": true},
+  {"title": "Introducing a new pattern for agent memory: summarise then retrieve", "snippet": "Long conversations overflow context. We compare buffer, summary and vector memory.", "source_type": "engineering", "teachable": true},
+  {"title": "Why multi-agent systems fail: lessons from 200 production traces", "snippet": "Coordination errors, role confusion and runaway loops account for most failures.", "source_type": "research", "teachable": true},
+  {"title": "Evaluating RAG pipelines with LLM-as-a-judge", "snippet": "A practical framework for measuring faithfulness and answer relevance.", "source_type": "engineering", "teachable": true},
+  {"title": "Model Context Protocol explained for beginners", "snippet": "MCP standardises how assistants connect to tools and data, like USB-C for AI apps.", "source_type": "official", "teachable": true},
+  {"title": "Planning with reflection: agents that critique their own steps", "snippet": "A simple self-critique loop raises task success on web navigation benchmarks.", "source_type": "research", "teachable": true},
+  {"title": "AI agent startup raises $120M Series C at $2B valuation", "snippet": "The round was led by top investors as the company expands its sales team.", "source_type": "news", "teachable": false},
+  {"title": "Chipmaker shares jump after earnings beat on AI demand", "snippet": "Stock rose 8% in after-hours trading following quarterly results.", "source_type": "news", "teachable": false},
+  {"title": "Tech giant announces partnership with consulting firm on AI", "snippet": "The multi-year deal will bring AI tools to enterprise clients.", "source_type": "news", "teachable": false},
+  {"title": "CEO says AGI is two years away in podcast interview", "snippet": "In a wide-ranging interview the executive shared predictions about the future.", "source_type": "news", "teachable": false},
+  {"title": "Authors file lawsuit against AI company over training data", "snippet": "The suit alleges copyrighted books were used without permission.", "source_type": "news", "teachable": false},
+  {"title": "Company announces layoffs as it restructures around AI", "snippet": "About 5% of staff will be affected, the company said in a memo.", "source_type": "news", "teachable": false}
+]
